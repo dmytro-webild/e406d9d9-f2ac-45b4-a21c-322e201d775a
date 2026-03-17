@@ -46,7 +46,7 @@ export default function LandingPage() {
         <HeroBillboardCarousel
           title="Fast, Affordable Auto Service You Can Trust"
           description="Same-day service from local experts in Watertown. Get back on the road fast with competitive pricing and reliable repairs."
-          background="circleGradient"
+          background={{ variant: "plain" }}
           tag="Local Watertown Expert"
           tagIcon={Zap}
           tagAnimation="slide-up"
